@@ -9,7 +9,7 @@ To my team members. Please don't hesitate to ask questions or add your own code 
 To send an email to a user, we need to build a method that uses Google's SMTP servers. You will be required to have a Google account setup for SMTP emails. This can be done with a quick Google search.
 
 This code will need to be placed in a try-catch statement to take care of any exception errors that may arise.
-```
+```csharp
 //Set the from and to email addresses.
 var fromEmail = new MailAddress("support_email@googledomain.com", "Display Name");
 var toEmail = new MailAddress("to_email@anydomain.com");
@@ -42,7 +42,7 @@ client.Send(mail);
 
 ### Create an HTTP GET method in ASP.NET using ASP.NET Controllers
 This is an abstract example of how to write an HTTP GET method.
-```
+```csharp
 //This method can only be accessed by using a GET Request: await httpClient.GetAsync(linkAddress);
 //Link to access: www.ourapiserver.com/api/HTTP_GET_Example?parameter1=somethingcool
 
@@ -64,7 +64,7 @@ public string GETExample()
 
 ### Create an HTTP POST method in ASP.NET using ASP.NET Controllers
 This is an abstract example of how to write an HTTP POST method.
-```
+```csharp
 //This method can only be accessed by using a POST Request: await httpClient.PostAsync(linkAddress, null);
 //Link to access: www.ourapiserver.com/api/HTTP_POST_Example?parameter1=somethingcool
 
@@ -86,7 +86,7 @@ public string GETExample()
 
 ### Insert into a database using LINQ to SQL
 How to insert a new user into a users table using LINQ to SQL
-```
+```csharp
 //A dbContext is created in our ASP.NET project. This can be researched as I'm too lazy to document it.
 DBNameDataContext dbContext = new DBNameDataContext(sqlConnStr);
 
@@ -105,7 +105,7 @@ dbContext.SubmitChanges(); 			 //Submit all changes which will trigger a inserti
 
 ### Retrieve data from a database using LINQ to SQL
 How to get an email address from a user table using LINQ to SQL
-```
+```csharp
 //A dbContext is created in our ASP.NET project. This can be researched as I'm too lazy to document it.
 DBNameDataContext dbContext = new DBNameDataContext(sqlConnStr);
 
