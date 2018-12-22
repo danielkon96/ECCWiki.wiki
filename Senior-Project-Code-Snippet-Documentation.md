@@ -1,4 +1,3 @@
-# Senior Project Code Snippet Documentation
 In this wiki, I will be posting code snippets that will give my senior project members a foundation to start from. I will not be using or discussing any design patterns such as the famous MVVM. However, these design patterns may or may not be integrated into this wiki at a later time.
 
 To my team members. Please don't hesitate to ask questions or add your own code examples to this document.
