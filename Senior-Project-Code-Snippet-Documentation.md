@@ -199,7 +199,7 @@ private async void OnLoginButton_Clicked(object sender, EventArgs e)
 }
 ```
 
-Sha512 Hash Code:
+Sha512 Hash:
 
 ```csharp
 /// <summary>
@@ -213,10 +213,10 @@ public static string SHA512Hash(string text)
 }
 ```
 
-LoginCode method:
+LoginMethod:
 
 ```csharp
-public async Task<string> Login(string username, string password)
+public async Task<string> LoginMethod(string username, string password)
 try
 {
 	//Set our query string parameters.
